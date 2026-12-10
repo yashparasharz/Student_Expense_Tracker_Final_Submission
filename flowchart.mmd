@@ -1,0 +1,20 @@
+flowchart TD
+    A([Start]) --> B[Load expenses from CSV]
+    B --> C[Display main menu]
+    C --> D{User choice}
+    D -->|1 Add| E[Validate date, amount, category and description]
+    E --> F[Append record and save CSV]
+    F --> C
+    D -->|2 View| G[Display all records]
+    G --> C
+    D -->|3 Search| H[Match keyword with category or description]
+    H --> C
+    D -->|4 Summary| I[Calculate total, category and month totals]
+    I --> C
+    D -->|5 Delete| J[Find ID and save updated CSV]
+    J --> C
+    D -->|6 Export| K[Write text report]
+    K --> C
+    D -->|0 Exit| L([End])
+    D -->|Invalid| M[Show error message]
+    M --> C

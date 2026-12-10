@@ -1,0 +1,47 @@
+STUDENT EXPENSE TRACKER — SAMPLE CONSOLE OUTPUT
+(Example session using the supplied sample records)
+
+Welcome! Your saved expense records have been loaded.
+
+================================================
+       STUDENT EXPENSE TRACKER
+================================================
+1. Add expense
+2. View all expenses
+3. Search expenses
+4. View expense summary
+5. Delete an expense
+6. Export text report
+0. Exit
+================================================
+Enter your choice: 2
+
+--- All Expenses ---
+ID   Date          Amount (INR)  Category        Description
+---------------------------------------------------------------------------
+1    2026-11-24          120.00  Food            Lunch at college
+2    2026-11-24           45.00  Travel          Metro fare
+3    2026-11-25          250.00  Books           Python reference book
+4    2026-11-25           80.00  Food            Evening snacks
+5    2026-11-26           60.00  Stationery      Notebook
+---------------------------------------------------------------------------
+Total records: 5
+
+Enter your choice: 4
+
+--- Expense Summary ---
+Total expenditure: INR 555.00
+
+Category-wise expenditure:
+  Books              INR 250.00
+  Food               INR 200.00
+  Stationery         INR 60.00
+  Travel             INR 45.00
+
+Month-wise expenditure:
+  2026-11: INR 555.00
+
+Enter your choice: 0
+Thank you for using Student Expense Tracker. Goodbye!
+
+Note: This is an illustrative sample transcript. Run the program to capture actual screenshots and verify output on your system.

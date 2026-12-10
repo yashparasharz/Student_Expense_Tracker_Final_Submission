@@ -1,0 +1,6 @@
+expense_id,date,amount,category,description
+1,2026-11-24,120.00,Food,Lunch at college
+2,2026-11-24,45.00,Travel,Metro fare
+3,2026-11-25,250.00,Books,Python reference book
+4,2026-11-25,80.00,Food,Evening snacks
+5,2026-11-26,60.00,Stationery,Notebook
