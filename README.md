@@ -51,14 +51,3 @@ python -m unittest -v
 - `Viva_Questions.md` — viva preparation
 - `sample_output.txt` — sample console interaction
 
-## Important before submission
-1. Run the program on the computer that will be used for demonstration.
-2. Run the automated tests and record the actual result.
-3. Capture genuine screenshots of the running program and insert them into the report if your faculty requires screenshots.
-4. Confirm the prescribed LMS report format, section/batch, faculty name and any cover-page requirements. These were not included in the notice shared here.
-5. Replace suggested team responsibilities with each member's actual contribution.
-6. Upload the project folder to a GitHub repository and verify that it is public/accessibly shared. Add the repository URL to your submission.
-7. Add your actual LinkedIn profile URL where required.
-
-## Scope and limitations
-This is a beginner-level, local, single-user command-line application. It does not integrate with bank accounts, perform online payments, provide cloud synchronization or implement user authentication.
